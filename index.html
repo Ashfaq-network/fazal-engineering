@@ -3,443 +3,477 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fazal Engineering | Steel Structures & Construction — Colombo, Sri Lanka</title>
-    <meta name="description" content="Fazal Engineering — 27 years of steel structures, warehouse & factory buildings, automotive showrooms and construction in Colombo, Sri Lanka. Call +94 76 210 9044.">
-    <meta name="theme-color" content="#FFFFFF">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230A0A0A'/><rect x='10' y='10' width='80' height='80' fill='none' stroke='%231B39FF' stroke-width='6'/><text x='50' y='62' font-family='Arial, sans-serif' font-size='34' font-weight='bold' fill='%231B39FF' text-anchor='middle'>FE</text></svg>">
+    <title>Fazal Engineering — Structural Steel Drawing Set, Colombo</title>
+    <meta name="description" content="Fazal Engineering — 27 years of structural steel, warehouse & factory buildings, automotive showrooms and construction in Colombo, Sri Lanka. Call +94 76 210 9044.">
+    <meta name="theme-color" content="#15171B">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%2315171B'/><rect x='14' y='14' width='72' height='72' fill='none' stroke='%230E9AA7' stroke-width='4'/><path d='M30 70V30h34v10H40v8h18v10H40v12z' fill='%23ECEFF2'/></svg>">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/css/all.min.css">
 
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/animations.css">
-    <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
+
     <!-- Preloader -->
     <div class="preloader">
         <div class="preloader-content">
-            <div class="preloader-logo">
-                <span class="logo-text">FAZAL</span>
-                <span class="logo-sub">ENGINEERING — COLOMBO</span>
-            </div>
-            <div class="preloader-bar">
-                <div class="preloader-progress"></div>
-            </div>
-            <span class="preloader-year">EST. 1999</span>
+            <span class="preloader-dwg">DWG NO. A-000</span>
+            <span class="preloader-logo">FAZAL<b>ENGINEERING</b></span>
+            <div class="preloader-bar"><span class="preloader-progress"></span></div>
+            <span class="preloader-note">LOADING DRAWING SET · EST. 1999</span>
         </div>
     </div>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#home" class="nav-logo">
-                <span class="logo-mark">FE</span>
-                <span class="logo-type">
-                    <span class="logo-main">FAZAL</span>
-                    <span class="logo-sub">ENGINEERING</span>
-                </span>
-            </a>
-            <button class="nav-toggle" aria-label="Menu" type="button">
-                <span></span>
-                <span></span>
-                <span></span>
+    <!-- CAD crosshair -->
+    <div class="crosshair" id="crosshair" aria-hidden="true">
+        <span class="ch-h"></span><span class="ch-v"></span><span class="ch-dot"></span>
+    </div>
+
+    <!-- Top bar -->
+    <header class="topbar">
+        <a href="#home" class="brand">
+            <span class="brand-mark">FE</span>
+            <span class="brand-type">
+                <b>FAZAL</b>
+                <small>STRUCTURAL ENGINEERING</small>
+            </span>
+        </a>
+
+        <nav class="topnav" id="topnav">
+            <a href="#home" class="topnav-link" data-spy="home"><span>01</span>HOME</a>
+            <a href="#services" class="topnav-link" data-spy="services"><span>02</span>SERVICES</a>
+            <a href="#work" class="topnav-link" data-spy="work"><span>03</span>WORK</a>
+            <a href="#about" class="topnav-link" data-spy="about"><span>04</span>ABOUT</a>
+            <a href="#contact" class="topnav-link" data-spy="contact"><span>05</span>CONTACT</a>
+        </nav>
+
+        <div class="topbar-right">
+            <span class="rev">REV 05 · 2026</span>
+            <a href="#contact" class="btn-issue">ISSUE A QUOTE</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+                <span></span><span></span><span></span>
             </button>
-            <ul class="nav-menu">
-                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
-                <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
-                <li class="nav-item"><a href="#projects" class="nav-link">Work</a></li>
-                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
-                <li class="nav-item nav-item-cta"><a href="#contact" class="nav-cta">Get a Quote</a></li>
-            </ul>
         </div>
-    </nav>
-
-    <!-- Hero -->
-    <header id="home" class="hero">
-        <div class="hero-inner">
-            <div class="hero-topbar">
-                <span>[ EST. 1999 ] COLOMBO, SRI LANKA</span>
-                <span class="hide-sm">STEEL / STRUCTURAL / CIVIL</span>
-                <span class="hide-sm">+94 76 210 9044</span>
-            </div>
-
-            <div class="hero-main">
-                <div class="hero-copy">
-                    <span class="tag">FIG.01 — ENGINEERING DIVISION</span>
-                    <h1 class="hero-title">
-                        <span class="line">STEEL</span>
-                        <span class="line">BUILT TO</span>
-                        <span class="line"><span class="highlight">LAST.</span></span>
-                    </h1>
-                    <p class="hero-description">
-                        Engineering precision meets architectural vision. For 27 years Fazal has delivered steel structures, factories and commercial builds across Sri Lanka — built to endure.
-                    </p>
-                    <div class="hero-actions">
-                        <a href="#projects" class="btn btn-primary magnetic"><span>View Our Work</span><i class="fas fa-arrow-right"></i></a>
-                        <a href="#contact" class="btn btn-secondary magnetic"><span>Get a Quote</span></a>
-                    </div>
-                    <div class="hero-mini">
-                        <div class="mini"><strong>27</strong><span>YEARS</span></div>
-                        <div class="mini"><strong>250+</strong><span>PROJECTS</span></div>
-                        <div class="mini"><strong>50+</strong><span>TEAM</span></div>
-                    </div>
-                </div>
-
-                <div class="hero-visual">
-                    <div class="hero-frame">
-                        <div class="hero-frame-img">
-                            <img src="images/warehouse.jpeg" alt="Steel warehouse structure by Fazal Engineering">
-                        </div>
-                        <span class="frame-tag">WAREHOUSE / COLOMBO</span>
-                    </div>
-                    <span class="hero-badge">SINCE<br><b>1999</b></span>
-                    <span class="hero-corner">↘</span>
-                </div>
-            </div>
-        </div>
-        <div class="hero-stripe"></div>
     </header>
 
-    <!-- Ticker -->
-    <div class="ticker" aria-hidden="true">
-        <div class="ticker-track">
-            <div class="ticker-group">
-                <span>Warehouse Structures</span><i>+</i>
-                <span>Factory Buildings</span><i>+</i>
-                <span>Automotive Showrooms</span><i>+</i>
-                <span>Indoor Sports Complex</span><i>+</i>
-                <span>Building Extensions</span><i>+</i>
-                <span>Steel Staircases</span><i>+</i>
-            </div>
-            <div class="ticker-group">
-                <span>Warehouse Structures</span><i>+</i>
-                <span>Factory Buildings</span><i>+</i>
-                <span>Automotive Showrooms</span><i>+</i>
-                <span>Indoor Sports Complex</span><i>+</i>
-                <span>Building Extensions</span><i>+</i>
-                <span>Steel Staircases</span><i>+</i>
-            </div>
-        </div>
-    </div>
+    <!-- Tool rail -->
+    <aside class="toolrail" aria-label="Tools">
+        <a href="#home" class="tool" data-tip="HOME"><i class="fas fa-house"></i></a>
+        <a href="#services" class="tool" data-tip="SPECS"><i class="fas fa-layer-group"></i></a>
+        <a href="#work" class="tool" data-tip="SHEETS"><i class="fas fa-images"></i></a>
+        <a href="#about" class="tool" data-tip="NOTES"><i class="fas fa-file-lines"></i></a>
+        <a href="#contact" class="tool" data-tip="ISSUE"><i class="fas fa-paper-plane"></i></a>
+        <span class="tool-sep"></span>
+        <button class="tool" data-tip="PRINT" onclick="window.print()"><i class="fas fa-print"></i></button>
+    </aside>
 
-    <!-- Services -->
-    <section id="services" class="services">
-        <div class="section-head">
-            <span class="tag">02 / CAPABILITIES</span>
-            <h2 class="section-title">WHAT WE BUILD</h2>
-            <p class="section-sub">Warehouse structures, factory buildings, automotive showrooms, steel indoor sports complexes, building extensions &amp; steel staircases — engineered to last.</p>
+    <!-- Info panel -->
+    <aside class="infopanel">
+        <div class="panel-block">
+            <h3 class="panel-title">PROJECT DATA</h3>
+            <div class="panel-row"><span>CLIENT</span><b>Fazal Engineering</b></div>
+            <div class="panel-row"><span>DISCIPLINE</span><b>Steel &amp; Civil</b></div>
+            <div class="panel-row"><span>LOCATION</span><b>Colombo, LK</b></div>
+            <div class="panel-row"><span>FOUNDED</span><b>1999</b></div>
+            <div class="panel-row"><span>STATUS</span><b class="live"><i></i>ACTIVE</b></div>
         </div>
 
-        <div class="services-grid">
-            <article class="service-card">
-                <div class="service-top">
-                    <span class="service-num">01</span>
-                    <span class="service-arrow"><i class="fas fa-arrow-up-right-from-square"></i></span>
-                </div>
-                <h3 class="service-title">Warehouse Structures</h3>
-                <p class="service-desc">Design, fabrication &amp; erection of strong, cost-effective steel warehouses.</p>
-                <div class="service-thumb"><img src="images/warehouse2.jpeg" alt="Warehouse Structures"></div>
-                <a href="#contact" class="service-link">Get a Quote <i class="fas fa-arrow-right"></i></a>
-            </article>
-
-            <article class="service-card">
-                <div class="service-top">
-                    <span class="service-num">02</span>
-                    <span class="service-arrow"><i class="fas fa-arrow-up-right-from-square"></i></span>
-                </div>
-                <h3 class="service-title">Factory Building</h3>
-                <p class="service-desc">Custom steel factories built for durability and efficient operations.</p>
-                <div class="service-thumb"><img src="images/commercial-building.jpg" alt="Factory Building" onerror="this.src='https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&q=80'"></div>
-                <a href="#contact" class="service-link">Get a Quote <i class="fas fa-arrow-right"></i></a>
-            </article>
-
-            <article class="service-card">
-                <div class="service-top">
-                    <span class="service-num">03</span>
-                    <span class="service-arrow"><i class="fas fa-arrow-up-right-from-square"></i></span>
-                </div>
-                <h3 class="service-title">Automotive Showroom</h3>
-                <p class="service-desc">Modern steel &amp; civil construction with sleek, functional layouts.</p>
-                <div class="service-thumb"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=600&q=80" alt="Automotive Showroom"></div>
-                <a href="#contact" class="service-link">Get a Quote <i class="fas fa-arrow-right"></i></a>
-            </article>
-
-            <article class="service-card">
-                <div class="service-top">
-                    <span class="service-num">04</span>
-                    <span class="service-arrow"><i class="fas fa-arrow-up-right-from-square"></i></span>
-                </div>
-                <h3 class="service-title">Indoor Sports Complex</h3>
-                <p class="service-desc">Large-span steel structures for strength, safety and space.</p>
-                <div class="service-thumb"><img src="images/indoor.jpeg" alt="Indoor Sports Complex"></div>
-                <a href="#contact" class="service-link">Get a Quote <i class="fas fa-arrow-right"></i></a>
-            </article>
-
-            <article class="service-card">
-                <div class="service-top">
-                    <span class="service-num">05</span>
-                    <span class="service-arrow"><i class="fas fa-arrow-up-right-from-square"></i></span>
-                </div>
-                <h3 class="service-title">Building Extensions</h3>
-                <p class="service-desc">Seamless extensions to your property with quality workmanship.</p>
-                <div class="service-thumb"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&q=80" alt="Building Extensions"></div>
-                <a href="#contact" class="service-link">Get a Quote <i class="fas fa-arrow-right"></i></a>
-            </article>
-
-            <article class="service-card">
-                <div class="service-top">
-                    <span class="service-num">06</span>
-                    <span class="service-arrow"><i class="fas fa-arrow-up-right-from-square"></i></span>
-                </div>
-                <h3 class="service-title">Steel Staircases</h3>
-                <p class="service-desc">Custom fabricated steel staircases — strong, elegant and precise.</p>
-                <div class="service-thumb"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80" alt="Steel Staircases"></div>
-                <a href="#contact" class="service-link">Get a Quote <i class="fas fa-arrow-right"></i></a>
-            </article>
-        </div>
-    </section>
-
-    <!-- Stats -->
-    <section class="stats">
-        <div class="stats-container">
-            <div class="stat-item">
-                <div class="stat-value"><span class="stat-number" data-count="250">0</span><span class="stat-plus">+</span></div>
-                <div class="stat-label">Projects Completed</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-value"><span class="stat-number" data-count="150">0</span><span class="stat-plus">+</span></div>
-                <div class="stat-label">Happy Clients</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-value"><span class="stat-number" data-count="27">0</span><span class="stat-plus"></span></div>
-                <div class="stat-label">Years Experience</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-value"><span class="stat-number" data-count="50">0</span><span class="stat-plus">+</span></div>
-                <div class="stat-label">Expert Team</div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects" class="projects">
-        <div class="section-head">
-            <span class="tag">03 / SELECTED WORK</span>
-            <h2 class="section-title">BUILDS THAT STAND</h2>
-            <p class="section-sub">A proven track record of quality steel and construction work across Sri Lanka.</p>
+        <div class="panel-block">
+            <h3 class="panel-title">LAYERS</h3>
+            <button class="layer" data-go="home"><i style="--c:#0E9AA7"></i>Structure</button>
+            <button class="layer" data-go="services"><i style="--c:#E23B2E"></i>Services</button>
+            <button class="layer" data-go="work"><i style="--c:#C9CDD2"></i>Projects</button>
+            <button class="layer" data-go="about"><i style="--c:#8B9097"></i>Notes</button>
+            <button class="layer" data-go="contact"><i style="--c:#E23B2E"></i>Issue</button>
         </div>
 
-        <div class="projects-grid">
-            <article class="project-card">
-                <div class="project-image">
-                    <img src="images/warehouse.jpeg" alt="Industrial Warehouses">
-                    <span class="project-tag">P.01</span>
-                </div>
-                <div class="project-meta">
-                    <h3 class="project-title">Industrial Warehouses</h3>
-                    <span class="project-cat">Warehouse Structures / Colombo</span>
-                </div>
-            </article>
-
-            <article class="project-card">
-                <div class="project-image">
-                    <img src="images/commercial-building.jpg" alt="Steel Factory Buildings" onerror="this.src='https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=800&q=80'">
-                    <span class="project-tag">P.02</span>
-                </div>
-                <div class="project-meta">
-                    <h3 class="project-title">Steel Factory Buildings</h3>
-                    <span class="project-cat">Factory Building / Colombo</span>
-                </div>
-            </article>
-
-            <article class="project-card">
-                <div class="project-image">
-                    <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80" alt="Automotive Showrooms">
-                    <span class="project-tag">P.03</span>
-                </div>
-                <div class="project-meta">
-                    <h3 class="project-title">Automotive Showrooms</h3>
-                    <span class="project-cat">Showroom / Colombo</span>
-                </div>
-            </article>
-
-            <article class="project-card">
-                <div class="project-image">
-                    <img src="images/indoor.jpeg" alt="Steel Indoor Sports Complex">
-                    <span class="project-tag">P.04</span>
-                </div>
-                <div class="project-meta">
-                    <h3 class="project-title">Indoor Sports Complex</h3>
-                    <span class="project-cat">Steel Structure / Colombo</span>
-                </div>
-            </article>
-
-            <article class="project-card">
-                <div class="project-image">
-                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200&q=80" alt="Building Extensions & Steel Staircases">
-                    <span class="project-tag">P.05</span>
-                </div>
-                <div class="project-meta">
-                    <h3 class="project-title">Extensions &amp; Steel Staircases</h3>
-                    <span class="project-cat">Construction / Colombo</span>
-                </div>
-            </article>
+        <div class="panel-block">
+            <h3 class="panel-title">CONNECT</h3>
+            <div class="panel-social">
+                <a href="https://www.facebook.com/FahadFazeel" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.tiktok.com/@fazal_engineering" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.instagram.com/fe.engineeringsrilanka" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
         </div>
+    </aside>
 
-        <div class="projects-cta">
-            <a href="#contact" class="btn btn-primary magnetic"><span>Discuss Your Project</span><i class="fas fa-arrow-right"></i></a>
-        </div>
-    </section>
+    <!-- Workspace -->
+    <main class="workspace">
 
-    <!-- About -->
-    <section id="about" class="about">
-        <div class="about-container">
-            <div class="about-image">
-                <div class="about-image-wrapper">
-                    <img src="images/commercial-building.jpg" alt="Fazal Engineering project" onerror="this.src='https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1000&q=80'">
-                </div>
-                <div class="about-badge">
-                    <span class="badge-number">27</span>
-                    <span class="badge-text">YEARS<br>OF BUILDING</span>
-                </div>
+        <!-- HERO SHEET -->
+        <section id="home" class="sheet sheet-hero">
+            <div class="sheet-top">
+                <span>A-100 · GENERAL ARRANGEMENT</span>
+                <span>SCALE 1:100 · REV 05</span>
             </div>
 
-            <div class="about-content">
-                <span class="tag">04 / WHO WE ARE</span>
-                <h2 class="section-title">BUILDING DREAMS, DELIVERING EXCELLENCE</h2>
-                <p class="about-text">Established in 1999, Fazal Engineering has 27 years of experience in construction and engineering in Colombo, Sri Lanka.</p>
-                <p class="about-text">We provide services in steel structures, civil construction, renovations and interior works. Our goal is to deliver quality work, reliable service and practical solutions that meet our customers' needs.</p>
-                <p class="about-text">With an experienced team, we are committed to completing every project with care and professionalism.</p>
-                <p class="about-tagline">FAZAL ENGINEERING — BUILDING DREAMS &amp; DELIVERING EXCELLENCE</p>
-
-                <div class="about-features">
-                    <div class="about-feature">
-                        <span class="feature-no">01</span>
-                        <h4>27 Years Experience</h4>
-                        <p>Trusted expertise since 1999</p>
+            <div class="hero-sheet">
+                <div class="hero-left">
+                    <span class="kicker">FAZAL ENGINEERING — COLOMBO, SRI LANKA</span>
+                    <h1 class="hero-title">STEEL<br>ENGINEERED<br>TO <em>STAND</em></h1>
+                    <p class="hero-desc">Structural steel and civil construction delivered with drafting-level precision. Twenty-seven years of warehouses, factories and commercial builds across Sri Lanka.</p>
+                    <div class="hero-cmds">
+                        <a href="#work" class="cmd"><span>[F1]</span> VIEW DRAWINGS <i class="fas fa-arrow-right"></i></a>
+                        <a href="#contact" class="cmd cmd-red"><span>[F2]</span> REQUEST QUOTE</a>
                     </div>
-                    <div class="about-feature">
-                        <span class="feature-no">02</span>
-                        <h4>Quality Workmanship</h4>
-                        <p>Attention to detail in every project</p>
-                    </div>
-                    <div class="about-feature">
-                        <span class="feature-no">03</span>
-                        <h4>Reliable Service</h4>
-                        <p>Practical solutions you can count on</p>
-                    </div>
-                    <div class="about-feature">
-                        <span class="feature-no">04</span>
-                        <h4>Experienced Team</h4>
-                        <p>Skilled professionals, committed to excellence</p>
+                    <div class="hero-meta">
+                        <div><b>27</b><span>YEARS</span></div>
+                        <div><b>250+</b><span>PROJECTS</span></div>
+                        <div><b>150+</b><span>CLIENTS</span></div>
                     </div>
                 </div>
 
-                <a href="#contact" class="btn btn-primary magnetic"><span>Get To Know Us</span><i class="fas fa-arrow-right"></i></a>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA / Contact -->
-    <section id="contact" class="cta-section">
-        <div class="cta-inner">
-            <div class="cta-copy">
-                <span class="tag tag-light">05 / LET'S TALK</span>
-                <h2 class="cta-title">READY TO<br>BUILD <span class="accent">SOLID?</span></h2>
-                <p class="cta-description">Turn your plans into structures that last. Contact us today for a free consultation and quote.</p>
-                <div class="cta-buttons">
-                    <a href="tel:+94762109044" class="btn btn-cobalt magnetic"><span><i class="fas fa-phone"></i> +94 76 210 9044</span></a>
-                    <a href="mailto:fazalengineering01@gmail.com" class="btn btn-light magnetic"><span><i class="fas fa-envelope"></i> Email Us</span></a>
+                <div class="hero-draw">
+                    <div class="draw-frame">
+                        <svg class="frame-svg" viewBox="0 0 900 600" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Technical drawing of a steel portal frame">
+                            <!-- center line -->
+                            <line class="s-center" x1="450" y1="40" x2="450" y2="545"/>
+                            <!-- ground + hatch -->
+                            <line class="s-ink" x1="70" y1="510" x2="830" y2="510"/>
+                            <g class="s-hatch">
+                                <line x1="90" y1="510" x2="76" y2="530"/><line x1="130" y1="510" x2="116" y2="530"/>
+                                <line x1="170" y1="510" x2="156" y2="530"/><line x1="210" y1="510" x2="196" y2="530"/>
+                                <line x1="250" y1="510" x2="236" y2="530"/><line x1="290" y1="510" x2="276" y2="530"/>
+                                <line x1="330" y1="510" x2="316" y2="530"/><line x1="370" y1="510" x2="356" y2="530"/>
+                                <line x1="410" y1="510" x2="396" y2="530"/><line x1="450" y1="510" x2="436" y2="530"/>
+                                <line x1="490" y1="510" x2="476" y2="530"/><line x1="530" y1="510" x2="516" y2="530"/>
+                                <line x1="570" y1="510" x2="556" y2="530"/><line x1="610" y1="510" x2="596" y2="530"/>
+                                <line x1="650" y1="510" x2="636" y2="530"/><line x1="690" y1="510" x2="676" y2="530"/>
+                                <line x1="730" y1="510" x2="716" y2="530"/><line x1="770" y1="510" x2="756" y2="530"/>
+                                <line x1="810" y1="510" x2="796" y2="530"/>
+                            </g>
+                            <!-- foundations -->
+                            <rect class="s-ink" x="232" y="510" width="56" height="26"/>
+                            <rect class="s-ink" x="612" y="510" width="56" height="26"/>
+                            <!-- columns -->
+                            <line class="s-frame" x1="260" y1="510" x2="260" y2="225"/>
+                            <line class="s-frame" x1="640" y1="510" x2="640" y2="225"/>
+                            <!-- rafters -->
+                            <line class="s-frame" x1="260" y1="225" x2="450" y2="140"/>
+                            <line class="s-frame" x1="450" y1="140" x2="640" y2="225"/>
+                            <!-- knee braces -->
+                            <line class="s-ink" x1="260" y1="280" x2="305" y2="225"/>
+                            <line class="s-ink" x1="640" y1="280" x2="595" y2="225"/>
+                            <!-- purlins -->
+                            <g class="s-hatch">
+                                <line x1="300" y1="207" x2="300" y2="219"/><line x1="345" y1="188" x2="345" y2="200"/>
+                                <line x1="390" y1="169" x2="390" y2="181"/>
+                                <line x1="510" y1="181" x2="510" y2="169"/><line x1="555" y1="200" x2="555" y2="188"/>
+                                <line x1="600" y1="219" x2="600" y2="207"/>
+                            </g>
+                            <!-- top dimension -->
+                            <g class="s-dim">
+                                <line x1="260" y1="100" x2="640" y2="100"/>
+                                <line x1="260" y1="88" x2="260" y2="112"/>
+                                <line x1="640" y1="88" x2="640" y2="112"/>
+                                <path d="M260 100 l12 -4 v8 z" fill="#0E9AA7" stroke="none"/>
+                                <path d="M640 100 l-12 -4 v8 z" fill="#0E9AA7" stroke="none"/>
+                            </g>
+                            <text class="t-dim" x="450" y="92" text-anchor="middle">12 000</text>
+                            <!-- side dimension -->
+                            <g class="s-dim">
+                                <line x1="195" y1="225" x2="195" y2="510"/>
+                                <line x1="183" y1="225" x2="207" y2="225"/>
+                                <line x1="183" y1="510" x2="207" y2="510"/>
+                                <path d="M195 225 l-4 12 h8 z" fill="#0E9AA7" stroke="none"/>
+                                <path d="M195 510 l-4 -12 h8 z" fill="#0E9AA7" stroke="none"/>
+                            </g>
+                            <text class="t-dim" x="178" y="372" text-anchor="middle" transform="rotate(-90 178 372)">6 000</text>
+                            <!-- axis bubbles -->
+                            <g class="s-axis">
+                                <circle cx="260" cy="58" r="17"/><text x="260" y="63" text-anchor="middle">A</text>
+                                <circle cx="450" cy="58" r="17"/><text x="450" y="63" text-anchor="middle">B</text>
+                                <circle cx="640" cy="58" r="17"/><text x="640" y="63" text-anchor="middle">C</text>
+                            </g>
+                            <!-- callouts -->
+                            <g class="s-callout">
+                                <circle cx="450" cy="140" r="15"/><text x="450" y="145" text-anchor="middle">01</text>
+                                <line x1="462" y1="129" x2="628" y2="82"/>
+                                <text class="t-call" x="636" y="80">ROOF TRUSS</text>
+                            </g>
+                            <g class="s-callout">
+                                <circle cx="260" cy="360" r="15"/><text x="260" y="365" text-anchor="middle">02</text>
+                                <line x1="245" y1="368" x2="120" y2="430"/>
+                                <text class="t-call" x="34" y="446">STEEL COLUMN</text>
+                            </g>
+                            <g class="s-callout">
+                                <circle cx="640" cy="320" r="15"/><text x="640" y="325" text-anchor="middle">03</text>
+                                <line x1="655" y1="320" x2="770" y2="320"/>
+                                <text class="t-call" x="700" y="308">CLADDING</text>
+                            </g>
+                            <!-- small note -->
+                            <text class="t-note" x="450" y="575" text-anchor="middle">TYPICAL PORTAL FRAME SECTION — N.T.S.</text>
+                        </svg>
+                        <span class="corner tl"></span><span class="corner tr"></span>
+                        <span class="corner bl"></span><span class="corner br"></span>
+                    </div>
                 </div>
             </div>
 
-            <div class="cta-contact">
-                <div class="contact-row"><span>LOCATION</span><a href="https://maps.google.com/?q=Colombo,Sri+Lanka" target="_blank" rel="noopener noreferrer">Colombo, Sri Lanka</a></div>
-                <div class="contact-row"><span>PHONE</span><a href="tel:+94762109044">+94 76 210 9044</a></div>
-                <div class="contact-row"><span>EMAIL</span><a href="mailto:fazalengineering01@gmail.com">fazalengineering01@gmail.com</a></div>
-                <div class="contact-row"><span>HOURS</span><span>Mon–Sat · 8:00 AM – 6:00 PM</span></div>
+            <div class="titleblock">
+                <div class="tb-cell tb-firm">
+                    <span class="tb-label">FIRM</span>
+                    <b>FAZAL ENGINEERING</b>
+                </div>
+                <div class="tb-cell">
+                    <span class="tb-label">PROJECT</span>
+                    <b>STRUCTURAL STEEL WORKS</b>
+                </div>
+                <div class="tb-cell">
+                    <span class="tb-label">LOCATION</span>
+                    <b>COLOMBO · SRI LANKA</b>
+                </div>
+                <div class="tb-cell">
+                    <span class="tb-label">DRAWN / DATE</span>
+                    <b>FE · 2026</b>
+                </div>
+                <div class="tb-cell tb-scale">
+                    <span class="tb-label">SCALE</span>
+                    <b>1:100</b>
+                </div>
+                <div class="tb-cell tb-sheet">
+                    <span class="tb-label">SHEET</span>
+                    <b>A-000</b>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="footer-container">
-            <div class="footer-top">
-                <div class="footer-brand">
-                    <a href="#home" class="footer-logo">
-                        <span class="logo-mark">FE</span>
-                        <span class="logo-type">
-                            <span class="logo-main">FAZAL</span>
-                            <span class="logo-sub">ENGINEERING</span>
-                        </span>
-                    </a>
-                    <p class="footer-description">
-                        Building dreams &amp; delivering excellence since 1999. Steel structures, factory buildings, automotive showrooms, indoor sports complexes, extensions &amp; steel staircases in Colombo, Sri Lanka.
-                    </p>
-                    <div class="footer-social">
-                        <a href="https://www.facebook.com/FahadFazeel" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                        <a href="https://www.tiktok.com/@fazal_engineering" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
-                        <a href="https://www.instagram.com/fe.engineeringsrilanka" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <!-- SERVICES SHEET -->
+        <section id="services" class="sheet">
+            <div class="sheet-top">
+                <span>A-200 · DETAIL SCHEDULE</span>
+                <span>06 ITEMS · REV 05</span>
+            </div>
+
+            <div class="sheet-body">
+                <div class="sec-head">
+                    <span class="kicker">SCOPE OF WORKS / SCHEDULE</span>
+                    <h2 class="sec-title">SPECIFICATIONS</h2>
+                </div>
+
+                <div class="sched">
+                    <div class="sched-list">
+                        <div class="sched-head">
+                            <span>MARK</span><span>DESCRIPTION</span><span>SPEC</span>
+                        </div>
+
+                        <button class="sched-row is-active" data-img="images/warehouse2.jpeg" data-title="Warehouse Structures" data-note="Design, fabrication &amp; erection of strong, cost-effective steel warehouse structures built to last.">
+                            <span class="mark">S-01</span>
+                            <span class="desc"><b>Warehouse Structures</b><small>Design, fabrication &amp; erection of steel warehouses.</small></span>
+                            <span class="spec">PORTAL FRAME</span>
+                        </button>
+
+                        <button class="sched-row" data-img="images/commercial-building.jpg" data-title="Factory Building" data-note="Custom steel factory buildings designed for functionality, durability and efficient operations.">
+                            <span class="mark">S-02</span>
+                            <span class="desc"><b>Factory Building</b><small>Custom steel factories for efficient operations.</small></span>
+                            <span class="spec">INDUSTRIAL</span>
+                        </button>
+
+                        <button class="sched-row" data-img="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=900&q=80" data-title="Automotive Showroom" data-note="Modern steel and civil construction for automotive showrooms with sleek, functional layouts.">
+                            <span class="mark">S-03</span>
+                            <span class="desc"><b>Automotive Showroom</b><small>Steel &amp; civil builds with sleek layouts.</small></span>
+                            <span class="spec">COMMERCIAL</span>
+                        </button>
+
+                        <button class="sched-row" data-img="images/indoor.jpeg" data-title="Indoor Sports Complex" data-note="Large-span steel indoor sports complexes engineered for strength, safety and maximum space utilisation.">
+                            <span class="mark">S-04</span>
+                            <span class="desc"><b>Indoor Sports Complex</b><small>Large-span structures for strength &amp; space.</small></span>
+                            <span class="spec">LONG SPAN</span>
+                        </button>
+
+                        <button class="sched-row" data-img="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=900&q=80" data-title="Building Extensions" data-note="Seamless building extensions that add space to your existing property with quality workmanship.">
+                            <span class="mark">S-05</span>
+                            <span class="desc"><b>Building Extensions</b><small>Seamless extensions with quality workmanship.</small></span>
+                            <span class="spec">CIVIL</span>
+                        </button>
+
+                        <button class="sched-row" data-img="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=900&q=80" data-title="Steel Staircases" data-note="Custom fabricated steel staircases — strong, elegant and built for residential and commercial spaces.">
+                            <span class="mark">S-06</span>
+                            <span class="desc"><b>Steel Staircases</b><small>Custom fabricated staircases, strong &amp; elegant.</small></span>
+                            <span class="spec">FABRICATION</span>
+                        </button>
+                    </div>
+
+                    <aside class="sched-preview">
+                        <div class="preview-frame">
+                            <img id="previewImg" src="images/warehouse2.jpeg" alt="Selected service detail">
+                            <span class="preview-tag" id="previewTag">DETAIL / S-01</span>
+                            <span class="corner tl"></span><span class="corner tr"></span>
+                            <span class="corner bl"></span><span class="corner br"></span>
+                        </div>
+                        <div class="preview-caption">
+                            <h3 id="previewTitle">Warehouse Structures</h3>
+                            <p id="previewNote">Design, fabrication &amp; erection of strong, cost-effective steel warehouse structures built to last.</p>
+                            <a href="#contact" class="cmd cmd-red"><span>[↗]</span> REQUEST DETAIL</a>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- WORK SHEET -->
+        <section id="work" class="sheet">
+            <div class="sheet-top">
+                <span>A-300 · DRAWING REGISTER</span>
+                <span>05 SHEETS · REV 05</span>
+            </div>
+
+            <div class="sheet-body">
+                <div class="sec-head sec-head-row">
+                    <div>
+                        <span class="kicker">ISSUED DRAWINGS / PROJECTS</span>
+                        <h2 class="sec-title">THE REGISTER</h2>
+                    </div>
+                    <div class="filters" id="filters">
+                        <button class="filter is-active" data-filter="all">ALL</button>
+                        <button class="filter" data-filter="warehouse">WAREHOUSE</button>
+                        <button class="filter" data-filter="factory">FACTORY</button>
+                        <button class="filter" data-filter="showroom">SHOWROOM</button>
+                        <button class="filter" data-filter="sports">SPORTS</button>
+                        <button class="filter" data-filter="civil">CIVIL</button>
                     </div>
                 </div>
 
-                <div class="footer-links">
-                    <h3 class="footer-heading">Navigate</h3>
-                    <ul>
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#services">Services</a></li>
-                        <li><a href="#projects">Work</a></li>
-                        <li><a href="#about">About</a></li>
-                    </ul>
+                <div class="register" id="register">
+                    <article class="dwg" data-cat="warehouse">
+                        <div class="dwg-top"><span>A-301</span><span>REV A</span></div>
+                        <div class="dwg-img"><img src="images/warehouse.jpeg" alt="Industrial Warehouses"><span class="stamp">AS-BUILT</span></div>
+                        <div class="dwg-foot"><h3>Industrial Warehouses</h3><span>WAREHOUSE</span></div>
+                    </article>
+
+                    <article class="dwg" data-cat="factory">
+                        <div class="dwg-top"><span>A-302</span><span>REV B</span></div>
+                        <div class="dwg-img"><img src="images/commercial-building.jpg" alt="Steel Factory Buildings" onerror="this.src='https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=800&q=80'"><span class="stamp">AS-BUILT</span></div>
+                        <div class="dwg-foot"><h3>Steel Factory Buildings</h3><span>FACTORY</span></div>
+                    </article>
+
+                    <article class="dwg" data-cat="showroom">
+                        <div class="dwg-top"><span>A-303</span><span>REV A</span></div>
+                        <div class="dwg-img"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80" alt="Automotive Showrooms"><span class="stamp">AS-BUILT</span></div>
+                        <div class="dwg-foot"><h3>Automotive Showrooms</h3><span>SHOWROOM</span></div>
+                    </article>
+
+                    <article class="dwg" data-cat="sports">
+                        <div class="dwg-top"><span>A-304</span><span>REV A</span></div>
+                        <div class="dwg-img"><img src="images/indoor.jpeg" alt="Indoor Sports Complex"><span class="stamp">AS-BUILT</span></div>
+                        <div class="dwg-foot"><h3>Indoor Sports Complex</h3><span>SPORTS</span></div>
+                    </article>
+
+                    <article class="dwg" data-cat="civil">
+                        <div class="dwg-top"><span>A-305</span><span>REV C</span></div>
+                        <div class="dwg-img"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80" alt="Extensions & Steel Staircases"><span class="stamp">AS-BUILT</span></div>
+                        <div class="dwg-foot"><h3>Extensions &amp; Steel Staircases</h3><span>CIVIL</span></div>
+                    </article>
                 </div>
 
-                <div class="footer-links">
-                    <h3 class="footer-heading">Services</h3>
-                    <ul>
-                        <li><a href="#services">Warehouse Structures</a></li>
-                        <li><a href="#services">Factory Building</a></li>
-                        <li><a href="#services">Automotive Showroom</a></li>
-                        <li><a href="#services">Indoor Sports Complex</a></li>
-                        <li><a href="#services">Building Extensions</a></li>
-                        <li><a href="#services">Steel Staircases</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-contact">
-                    <h3 class="footer-heading">Get In Touch</h3>
-                    <div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>Colombo, Sri Lanka</span></div>
-                    <div class="contact-item"><i class="fas fa-phone"></i><a href="tel:+94762109044">+94 76 210 9044</a></div>
-                    <div class="contact-item"><i class="fas fa-envelope"></i><a href="mailto:fazalengineering01@gmail.com">fazalengineering01@gmail.com</a></div>
-                    <div class="contact-item"><i class="fas fa-clock"></i><span>Mon–Sat · 8:00 AM – 6:00 PM</span></div>
+                <div class="sheet-cta">
+                    <a href="#contact" class="cmd cmd-red"><span>[F2]</span> DISCUSS YOUR PROJECT <i class="fas fa-arrow-right"></i></a>
                 </div>
             </div>
+        </section>
 
-            <div class="footer-bottom">
-                <p>&copy; 2026 Fazal Engineering. All Rights Reserved.</p>
-                <p>DESIGNED &amp; BUILT IN COLOMBO</p>
+        <!-- ABOUT SHEET -->
+        <section id="about" class="sheet">
+            <div class="sheet-top">
+                <span>A-400 · GENERAL NOTES</span>
+                <span>27 YRS · REV 05</span>
             </div>
-        </div>
+
+            <div class="sheet-body">
+                <div class="notes-grid">
+                    <div class="notes-col">
+                        <span class="kicker">GENERAL NOTES / ABOUT THE FIRM</span>
+                        <h2 class="sec-title">BUILT ON<br>PRECISION</h2>
+                        <ol class="notes">
+                            <li><b>01</b><span><strong>Established 1999.</strong> Twenty-seven years of construction and engineering experience in Colombo, Sri Lanka.</span></li>
+                            <li><b>02</b><span><strong>Scope of works.</strong> Steel structures, civil construction, renovations and interior works delivered to specification.</span></li>
+                            <li><b>03</b><span><strong>Commitment.</strong> Quality workmanship, reliable service and practical solutions that meet our customers' needs.</span></li>
+                            <li><b>04</b><span><strong>Team.</strong> An experienced crew committed to completing every project with care and professionalism.</span></li>
+                        </ol>
+                        <p class="notes-tagline">FAZAL ENGINEERING — BUILDING DREAMS &amp; DELIVERING EXCELLENCE</p>
+                    </div>
+
+                    <div class="notes-side">
+                        <figure class="notes-figure">
+                            <div class="notes-figure-img">
+                                <img src="images/commercial-building.jpg" alt="Fazal Engineering site works" onerror="this.src='https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=1000&q=80'">
+                                <span class="corner tl"></span><span class="corner tr"></span>
+                                <span class="corner bl"></span><span class="corner br"></span>
+                            </div>
+                            <figcaption>FIG. A — SITE WORKS / COLOMBO</figcaption>
+                        </figure>
+
+                        <div class="datablock">
+                            <div class="data-row"><span>FOUNDED</span><b>1999</b></div>
+                            <div class="data-row"><span>BASE</span><b>COLOMBO, LK</b></div>
+                            <div class="data-row"><span>DISCIPLINE</span><b>STEEL · CIVIL</b></div>
+                            <div class="data-row"><span>TEAM</span><b>50+</b></div>
+                            <div class="data-row"><span>PROJECTS</span><b>250+</b></div>
+                        </div>
+
+                        <div class="big-stamp">EST.<br>1999</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SHEET -->
+        <section id="contact" class="sheet">
+            <div class="sheet-top">
+                <span>A-500 · ISSUE FOR CONSTRUCTION</span>
+                <span>TRANSMITTAL · REV 05</span>
+            </div>
+
+            <div class="sheet-body">
+                <div class="issue-grid">
+                    <div class="issue-left">
+                        <span class="kicker">START A PROJECT / TRANSMITTAL</span>
+                        <h2 class="issue-title">READY TO<br>BUILD <em>SOLID?</em></h2>
+                        <p class="issue-desc">Send us your plans and we'll return a free consultation and detailed quote. Structural steel, factories, showrooms and civil works across Sri Lanka.</p>
+                        <div class="issue-cmds">
+                            <a href="tel:+94762109044" class="cmd cmd-red"><span>[F1]</span> CALL +94 76 210 9044</a>
+                            <a href="mailto:fazalengineering01@gmail.com" class="cmd"><span>[F2]</span> EMAIL US</a>
+                        </div>
+                        <div class="big-stamp stamp-issue">ISSUED<br>FOR<br>CONSTRUCTION</div>
+                    </div>
+
+                    <div class="transmittal">
+                        <div class="trans-head"><span>TRANSMITTAL</span><span>A-500</span></div>
+                        <div class="trans-row"><span>TO</span><b>NEW CLIENT</b></div>
+                        <div class="trans-row"><span>PROJECT</span><b>YOUR NEXT BUILD</b></div>
+                        <div class="trans-row"><span>LOCATION</span><b>COLOMBO, SRI LANKA</b></div>
+                        <div class="trans-row"><span>PHONE</span><a href="tel:+94762109044">+94 76 210 9044</a></div>
+                        <div class="trans-row"><span>EMAIL</span><a href="mailto:fazalengineering01@gmail.com">fazalengineering01@gmail.com</a></div>
+                        <div class="trans-row"><span>HOURS</span><b>MON–SAT · 8–6</b></div>
+                        <div class="trans-row trans-sign"><span>ISSUED BY</span><b>FAZAL ENGINEERING</b></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Status bar -->
+    <footer class="statusbar">
+        <span class="status-item">FAZAL ENGINEERING © 2026</span>
+        <span class="status-item status-coord" id="statusCoord">X: 0000 · Y: 0000</span>
+        <span class="status-item hide-sm">SCALE 1:100</span>
+        <span class="status-item hide-sm">DWG A-000 · REV 05</span>
+        <span class="status-item status-live"><i></i> MODEL · COLOMBO, LK</span>
     </footer>
 
-    <!-- WhatsApp -->
-    <a href="https://wa.me/94762109044" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <!-- Floating actions -->
+    <a href="https://wa.me/94762109044" class="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
         <i class="fab fa-whatsapp"></i>
     </a>
-
-    <button class="back-to-top" aria-label="Back to top">
-        <i class="fas fa-chevron-up"></i>
-    </button>
+    <button class="totop" id="toTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
-    <script src="js/main.js"></script>
-    <script src="js/gsap-animations.js"></script>
-    <script src="js/smooth-scroll.js"></script>
+    <script src="js/app.js"></script>
 </body>
 </html>
