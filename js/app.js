@@ -181,18 +181,18 @@ document.addEventListener('DOMContentLoaded', function () {
     if (window.ScrollTrigger) {
         gsap.utils.toArray('.sheet:not(.sheet-hero)').forEach(sheet => {
             gsap.from(sheet, {
-                y: 26, opacity: 0, duration: 0.7, ease: 'power2.out',
-                scrollTrigger: { trigger: sheet, start: 'top 90%' }
+                y: 24, opacity: 0, duration: 0.6, ease: 'power2.out', immediateRender: false,
+                scrollTrigger: { trigger: sheet, start: 'top 92%', once: true }
             });
         });
 
         gsap.from('.sched-row', {
-            opacity: 0, x: -14, duration: 0.4, stagger: 0.05, ease: 'power2.out',
-            scrollTrigger: { trigger: '.sched', start: 'top 85%' }
+            opacity: 0, x: -12, duration: 0.4, stagger: 0.05, ease: 'power2.out', immediateRender: false,
+            scrollTrigger: { trigger: '.sched', start: 'top 88%', once: true }
         });
         gsap.from('.dwg', {
-            opacity: 0, y: 20, duration: 0.5, stagger: 0.07, ease: 'power2.out',
-            scrollTrigger: { trigger: '.register', start: 'top 88%' }
+            opacity: 0, y: 18, duration: 0.5, stagger: 0.06, ease: 'power2.out', immediateRender: false,
+            scrollTrigger: { trigger: '.register', start: 'top 92%', once: true }
         });
 
         window.addEventListener('resize', () => ScrollTrigger.refresh());
